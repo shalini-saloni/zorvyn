@@ -1,0 +1,204 @@
+/* ============== INSIGHTS HEADER ============== */
+.insights-header {
+  margin-bottom: 24px;
+}
+
+.insights-header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.insights-header p {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+/* ============== INSIGHT CARDS ============== */
+.insights-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.insight-card {
+  padding: 22px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.insight-card__icon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.insight-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.insight-card__label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.insight-card__value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.insight-card__detail {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* ============== INSIGHTS CHART ============== */
+.insights-chart {
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+/* ============== CATEGORY BREAKDOWN ============== */
+.insights-categories {
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.category-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.category-item__rank {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  width: 20px;
+  text-align: center;
+}
+
+.category-item__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.category-item__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.category-item__name {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.category-item__bar-wrapper {
+  height: 6px;
+  background: var(--bg-input);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.category-item__bar {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.category-item__values {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.category-item__amount {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.category-item__percent {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* ============== TIPS ============== */
+.insights-tips {
+  padding: 24px;
+}
+
+.tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tip-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  background: var(--expense-bg);
+  border: 1px solid rgba(244, 63, 94, 0.1);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.tip-item--positive {
+  background: var(--income-bg);
+  border-color: rgba(16, 185, 129, 0.1);
+}
+
+.tip-item__icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--expense-color);
+}
+
+.tip-item--positive .tip-item__icon {
+  color: var(--income-color);
+}
+
+.tip-item strong {
+  color: var(--text-primary);
+}
+
+/* ============== RESPONSIVE ============== */
+@media (max-width: 1024px) {
+  .insights-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .insights-cards {
+    grid-template-columns: 1fr;
+  }
+}
